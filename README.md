@@ -1,5 +1,7 @@
 # ttfx
 
+> **Kaizian's fork** of [omacom/ttfx](https://github.com/omacom/ttfx), unchanged at `v0.5.1`. [Kaizian](https://github.com/NobleDoodle/kaizian) builds it for its lock screen designs and screensaver. The rest of this README is upstream's.
+
 Terminal text effects as a single static binary. Pipe text in, pick an effect:
 
 ```sh
